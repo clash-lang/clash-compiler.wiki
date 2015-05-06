@@ -49,15 +49,11 @@ Run VHDL and SystemVerilog generation on files in the `tests/shouldwork` directo
 
 Patches are only accepted through GitHub pull requests.
 
-1. Go to the [clash-compiler](https://github.com/clash-lang/clash-compiler/) GitHub repository page, and click on _Fork_.
+1. Following the [Hacking](#hacking) section above.
+2. Go to the [clash-compiler](https://github.com/clash-lang/clash-compiler/) GitHub repository page, and click on _Fork_.
    <img src=https://help.github.com/assets/images/help/repository/fork_button.jpg height=50 />
    
-   This will create a new /remote/ `git` repository.
-2. Clone the central `clash-compiler` repository:
-
-   ```
-   $ git clone https://github.com/clash-lang/clash-compiler.git
-   ```
+   This will create a new _remote_ `git` repository.
 3. Add your forked repository as a new remote:
 
    ```
@@ -68,7 +64,7 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git checkout -b <BRANCH_NAME>
    ```
-5. Start hacking
+5. Start hacking.
 6. Commit changes sensibly!
 
    ```
