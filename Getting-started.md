@@ -83,8 +83,8 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git push -u <GITHUB_USERNAME> <BRANCH_NAME>
    ```
-9. Hack some more
-10. Commit and push some more:
+8. Hack some more
+9. Commit and push some more:
 
    ```
    $ git add -p
@@ -93,7 +93,7 @@ Patches are only accepted through GitHub pull requests.
    $ git commit
    $ git push
    ```
-11. Sync with central repository:
+10. Sync with central repository:
    
    ```
    $ git pull --rebase origin master
@@ -112,7 +112,7 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git push --force
    ```
-12. Create a pull request:
+11. Create a pull request:
    
    * Go to `https://github.com/<GITHUB_USERNAME>/clash-compiler`
    * Select the \<BRANCH_NAME\> <img src=https://help.github.com/assets/images/help/branch/pick-your-branch.png height=150 />
@@ -120,3 +120,13 @@ Patches are only accepted through GitHub pull requests.
    * Click the __Create pull request__ button.
 
      <img src=https://help.github.com/assets/images/help/pull_requests/pull-request-review-page.png width=600 />
+12. Updating the pull request:
+
+   * Once you've created a pull request, any changes to your branch will automatically be added to the pull request.
+   * To push your updated changes to your branch, always do:
+   
+   ```
+   $ git pull --rebase origin master
+   ... fix any conflicts ...
+   $ git push --force
+   ```
