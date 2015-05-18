@@ -64,7 +64,7 @@ Run VHDL and SystemVerilog generation on files in the `tests/shouldwork` directo
 
 Patches are only accepted through GitHub pull requests.
 
-1. Following the [Hacking](#hacking) section above.
+1. Following the [Hacking](#hacking) and [Running the testsuite](#running-the-testsuite) sections above.
 2. Go to the [clash-compiler](https://github.com/clash-lang/clash-compiler/) GitHub repository page, and click on _Fork_.
    <img src=https://help.github.com/assets/images/help/repository/fork_button.jpg height=50 />
    
@@ -127,7 +127,12 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git push --force
    ```
-11. Create a pull request:
+11. Make sure the testsuite passes:
+
+   ```
+   $ cabal exec clash-testsuite
+   ```
+12. Create a pull request:
    
    * Go to `https://github.com/<GITHUB_USERNAME>/clash-compiler`
    * Select the \<BRANCH_NAME\> <img src=https://help.github.com/assets/images/help/branch/pick-your-branch.png height=150 />
@@ -135,7 +140,7 @@ Patches are only accepted through GitHub pull requests.
    * Click the __Create pull request__ button.
 
      <img src=https://help.github.com/assets/images/help/pull_requests/pull-request-review-page.png width=600 />
-12. Updating the pull request:
+13. Updating the pull request:
 
    * Once you've created a pull request, any changes to your branch will automatically be added to the pull request.
    * To push your updated changes to your branch, always do:
