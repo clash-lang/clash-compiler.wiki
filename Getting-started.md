@@ -45,6 +45,21 @@ __NB:__ Only works for single module designs.
 
 Run VHDL and SystemVerilog generation on files in the `tests/shouldwork` directory.
 
+# Running the testsuite
+
+1. Install [ghdl](http://sourceforge.net/projects/ghdl-updates/) for your platform.
+2. Build the testsuite:
+
+   ```
+   $ cabal sandbox add-source testsuite
+   $ cabal install clash-testsuite
+   ```
+3. Run the testsuite:
+   
+   ```
+   $ cabal exec clash-testsuite
+   ```
+
 # Supplying patches
 
 Patches are only accepted through GitHub pull requests.
