@@ -25,7 +25,7 @@ $ cabal sandbox add-source clash-systemverilog
 $ cabal sandbox add-source clash-ghc
 $ cabal sandbox add-source ../clash-prelude
 $ cabal sandbox add-source ../ghc-typelits-natnormalise
-$ cabal install clash-ghc --dependencies-only
+$ cabal install clash-ghc
 ```
 
 Then to work interactively with the CLaSH compiler, run:
@@ -148,5 +148,8 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git pull --rebase origin master
    ... fix any conflicts ...
+   $ cabal install clash-ghc clash-testsuite
+   $ cabal exec clash-testsuite
+   ... ensure the testsuite passes ...
    $ git push --force
    ```
