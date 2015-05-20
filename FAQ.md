@@ -12,7 +12,7 @@ To run in interactive mode do:
 ```
 $ cabal exec clash -- --interactive
 clash> :cd foo/bar
-clash> :l Bar.hs
+clash> :l Baz.hs
 clash> :vhdl
 ```
 
