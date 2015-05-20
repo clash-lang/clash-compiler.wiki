@@ -1,0 +1,19 @@
+# How do I run `clash` within a `cabal` sandbox?
+
+Given the situation where:
+* Your sandbox dir is: `./.cabal-sandbox`
+* The code you want to compile is in: `./foo/bar`
+* The module containing the `topEntity` function is: `Baz.hs`
+
+To run in interactive mode do:
+```
+$ cabal exec clash -- --interactive
+clash> :cd foo/bar
+clash> :l Bar.hs
+clash> :vhdl
+```
+
+To run in batch mode do:
+```
+$ cabal exec clash -- -ifoo/bar --vhdl foo/bar/Baz.hs
+```
