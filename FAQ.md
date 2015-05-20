@@ -1,4 +1,7 @@
-# How do I run `clash` within a `cabal` sandbox?
+# Questions:
+* [How do I run `clash` within a `cabal` sandbox?](#how-do-i-run-clash-within-a-cabal-sandbox)
+
+## How do I run `clash` within a `cabal` sandbox?
 
 Given the situation where:
 * Your sandbox dir is: `./.cabal-sandbox`
