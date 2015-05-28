@@ -51,7 +51,7 @@ Run VHDL and SystemVerilog generation on files in the `tests/shouldwork` directo
 # Running the testsuite
 
 1. Install [ghdl](http://sourceforge.net/projects/ghdl-updates/) for your platform.
-2. Install [iverilog](http://iverilog.wikia.com/wiki/Installation_Guide). Make sure the version you install supports the '-N' option.
+2. Install [iverilog](http://iverilog.wikia.com/wiki/Installation_Guide). Make sure the package you install comes with a version of the 'vvp' program that supports the '-N' option.
 
    Some installation suggestions:
    * Ubuntu:
