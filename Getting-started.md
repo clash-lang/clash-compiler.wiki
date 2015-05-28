@@ -22,6 +22,7 @@ Run:
 $ cabal sandbox init
 $ cabal sandbox add-source clash-lib
 $ cabal sandbox add-source clash-vhdl
+$ cabal sandbox add-source clash-verilog
 $ cabal sandbox add-source clash-systemverilog
 $ cabal sandbox add-source clash-ghc
 $ cabal sandbox add-source ../clash-prelude
@@ -50,13 +51,28 @@ Run VHDL and SystemVerilog generation on files in the `tests/shouldwork` directo
 # Running the testsuite
 
 1. Install [ghdl](http://sourceforge.net/projects/ghdl-updates/) for your platform.
-2. Build the testsuite:
+2. Install [iverilog](http://iverilog.wikia.com/wiki/Installation_Guide). Make sure the version you install supports the '-N' option.
+
+   Some installation suggestions:
+   * Ubuntu:
+
+     ```
+     $ sudo add-apt-repository ppa:team-electronics/ppa
+     $ sudo apt-get update
+     $ sudo apt-get install iverilog-daily
+     ```
+
+   * OS X:
+     ```
+     $ brew install icarus-verilog --HEAD
+     ```
+3. Build the testsuite:
 
    ```
    $ cabal sandbox add-source testsuite
    $ cabal install clash-testsuite
    ```
-3. Run the testsuite:
+4. Run the testsuite:
    
    ```
    $ cabal exec clash-testsuite
