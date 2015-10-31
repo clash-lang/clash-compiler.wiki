@@ -43,12 +43,13 @@ Once loaded in GHCi, use the functions:
 ```
 genVHDL <FILENAME>
 genSystemVerilog <FILENAME>
+genVerilog <FILENAME>
 ```
 
-To generate VHDL and SystemVerilog respectively.
+To generate VHDL and (System)Verilog respectively.
 __NB:__ Only works for single module designs.
 
-Run VHDL and SystemVerilog generation on files in the `tests/shouldwork` directory.
+Run VHDL and ,(System)Verilog generation on files in the `tests/shouldwork` directory.
 
 # Running the testsuite
 
