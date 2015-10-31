@@ -9,6 +9,7 @@ Download sources:
 $ git clone https://github.com/clash-lang/clash-compiler.git
 $ git clone https://github.com/clash-lang/clash-prelude.git
 $ git clone https://github.com/clash-lang/ghc-tcplugins-extra.git
+$ git clone https://github.com/clash-lang/ghc-typelits-extra.git
 $ git clone https://github.com/clash-lang/ghc-typelits-natnormalise.git
 ```
 
@@ -27,6 +28,7 @@ $ cabal sandbox add-source clash-systemverilog
 $ cabal sandbox add-source clash-ghc
 $ cabal sandbox add-source ../clash-prelude
 $ cabal sandbox add-source ../ghc-tcplugins-extra
+$ cabal sandbox add-source ../ghc-typelits-extra
 $ cabal sandbox add-source ../ghc-typelits-natnormalise
 $ cabal install clash-ghc
 ```
