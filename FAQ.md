@@ -24,15 +24,15 @@ Now, given the situation where:
 
 To subsequently run in interactive mode do:
 ```
-$ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash --interactive
-clash> :cd foo/bar
-clash> :l Baz.hs
+$ cd foo/bar
+$ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash --interactive Baz.hs
 clash> :vhdl
 ``` 
 
 To run in batch mode do:
 ```
-$ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash -ifoo/bar --vhdl foo/bar/Baz.hs
+$ cd foo/bar
+$ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.hs
 ```
 
 ## How do I run `clash` within a `cabal` sandbox?
