@@ -1,16 +1,15 @@
-#Git and GitHub
+#Git, Stack, and GitHub
 
 All development takes place on Github, so familiarity with `git` is helpful.
+
+* Download and install [git](https://git-scm.com/downloads).
+* Download and install [stack](https://github.com/commercialhaskell/stack#readme).
 
 #Hacking
 
 Download sources:
 ```
 $ git clone https://github.com/clash-lang/clash-compiler.git
-$ git clone https://github.com/clash-lang/clash-prelude.git
-$ git clone https://github.com/clash-lang/ghc-tcplugins-extra.git
-$ git clone https://github.com/clash-lang/ghc-typelits-extra.git
-$ git clone https://github.com/clash-lang/ghc-typelits-natnormalise.git
 ```
 
 Go to clash-compiler dir:
@@ -20,17 +19,7 @@ $ cd clash-compiler
 
 Run:
 ```
-$ cabal sandbox init
-$ cabal sandbox add-source clash-lib
-$ cabal sandbox add-source clash-vhdl
-$ cabal sandbox add-source clash-verilog
-$ cabal sandbox add-source clash-systemverilog
-$ cabal sandbox add-source clash-ghc
-$ cabal sandbox add-source ../clash-prelude
-$ cabal sandbox add-source ../ghc-tcplugins-extra
-$ cabal sandbox add-source ../ghc-typelits-extra
-$ cabal sandbox add-source ../ghc-typelits-natnormalise
-$ cabal install clash-ghc
+$ stack build
 ```
 
 Then to work interactively with the CLaSH compiler, run:
@@ -69,16 +58,10 @@ Run VHDL and ,(System)Verilog generation on files in the `tests/shouldwork` dire
      ```
      $ brew install icarus-verilog --HEAD
      ```
-3. Build the testsuite:
-
-   ```
-   $ cabal sandbox add-source testsuite
-   $ cabal install clash-testsuite
-   ```
-4. Run the testsuite:
+3. Run the testsuite:
    
    ```
-   $ cabal exec clash-testsuite
+   $ stack exec -- clash-testsuite
    ```
 
 # Supplying patches
@@ -151,7 +134,8 @@ Patches are only accepted through GitHub pull requests.
 11. Make sure the testsuite passes:
 
    ```
-   $ cabal exec clash-testsuite
+   $ stack build
+   $ stack exec -- clash-testsuite
    ```
 12. Create a pull request:
    
@@ -169,8 +153,8 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git pull --rebase origin master
    ... fix any conflicts ...
-   $ cabal install clash-ghc clash-testsuite
-   $ cabal exec clash-testsuite
+   $ stack build
+   $ stack exec -- clash-testsuite
    ... ensure the testsuite passes ...
    $ git push --force
    ```
