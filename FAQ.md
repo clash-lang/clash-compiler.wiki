@@ -72,7 +72,7 @@ clash> :vhdl
 
 To run in batch mode do:
 ```
-$ stack exec -- clash --vhdl -i../ifoo/bar ../foo/bar/Baz.hs
+$ stack exec -- clash --vhdl -i../foo/bar ../foo/bar/Baz.hs
 ```
 
 ## How do I run `clash` within a `cabal` sandbox?
