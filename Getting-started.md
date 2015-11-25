@@ -36,9 +36,10 @@ genVerilog <FILENAME>
 ```
 
 To generate VHDL and (System)Verilog respectively.
-__NB:__ Only works for single module designs.
 
-Run VHDL and ,(System)Verilog generation on files in the `tests/shouldwork` directory.
+__NB:__ The functions/commands mentioned above only work for single module designs.
+
+Try to run VHDL and (System)Verilog generation on some of the files in the `tests/shouldwork` directory.
 
 # Running the testsuite
 
