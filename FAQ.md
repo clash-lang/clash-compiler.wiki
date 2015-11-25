@@ -1,8 +1,11 @@
 # Questions:
-* [How do I run and install `clash` using `stack`](#how-do-i-run-and-install-clash-using-stack)
+* [How do I run and install `clash` using `stack`?](#how-do-i-run-and-install-clash-using-stack)
+* [How do I run the _development_ version of `clash`?](#how-do-i-run-the-development-version-of-clash)
 * [How do I run `clash` within a `cabal` sandbox?](#how-do-i-run-clash-within-a-cabal-sandbox)
 
 ## How do I run and install `clash` using `stack`?
+
+__NB: The following commands should _not_ be run in a directory containing a `stack.yaml` file__
 
 You can _globally_ install `clash` using `stack` by:
 ```
@@ -33,6 +36,43 @@ To run in batch mode do:
 ```
 $ cd foo/bar
 $ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.hs
+```
+
+## How do I run the _development_ version of `clash`?
+
+__NB: The following instructions assume you have already installed a released version of `clash`__
+
+* Download and install [git](https://git-scm.com/downloads).
+* Download and install [stack](https://github.com/commercialhaskell/stack#readme).
+* Clone the clash repository:
+
+  ```
+  $ git clone https://github.com/clash-lang/clash-compiler.git
+  $ cd clash-compiler
+  ``` 
+
+* Install `clash` in the `clash-compiler` directory:
+
+  ```
+  $ stack build
+  ```
+
+Now, given the situation where:
+* You are currently in the `./clash-compiler` directory.
+* The code you want to compile is in the `../foo/bar` directory.
+* The module containing the `topEntity` function is `Baz.hs`.
+
+To run in interactive mode do:
+```
+$ stack exec -- clash --interactive
+clash> :cd ../foo/bar
+clash> :l Baz.hs
+clash> :vhdl
+```
+
+To run in batch mode do:
+```
+$ stack exec -- clash --vhdl -i../ifoo/bar ../foo/bar/Baz.hs
 ```
 
 ## How do I run `clash` within a `cabal` sandbox?
