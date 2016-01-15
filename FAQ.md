@@ -9,6 +9,7 @@ __NB: The following commands should _not_ be run in a directory containing a `st
 
 You can _globally_ install `clash` using `stack` by:
 ```
+$ stack setup --resolver=nightly
 $ stack install --resolver=nightly clash-ghc
 Run from outside a project, using implicit global project config
 Using resolver: nightly specified on command line
