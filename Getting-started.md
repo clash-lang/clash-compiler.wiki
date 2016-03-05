@@ -17,6 +17,11 @@ Go to clash-compiler dir:
 $ cd clash-compiler
 ```
 
+Pull also the necessary submodules (like `clash-prelude`):
+```
+git submodule update --init
+```
+
 Run:
 ```
 $ stack build
