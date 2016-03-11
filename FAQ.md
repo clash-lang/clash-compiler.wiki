@@ -3,7 +3,7 @@
 * [How do I run the _development_ version of `clash`?](#how-do-i-run-the-development-version-of-clash)
 * [How do I run `clash` within a `cabal` sandbox?](#how-do-i-run-clash-within-a-cabal-sandbox)
 * [How can I make Xilinx Vivado infer BlockRAMs for the CLaSH `blockRam` function?](#how-can-i-make-xilinx-vivado-infer-blockrams-for-the-clash-blockram-function)
-* [How do I solve Vivado error [Synth 8-4556]?](#how-do-i-solve-xilinx-vivado-error-synth-8-4556)
+* [How do I solve Xilinx Vivado error [Synth 8-4556]?](#how-do-i-solve-xilinx-vivado-error-synth-8-4556)
 
 ## How do I run and install `clash` using `stack`?
 
