@@ -52,6 +52,7 @@ __NB: The following instructions assume you have already installed a released ve
   ```
   $ git clone https://github.com/clash-lang/clash-compiler.git
   $ cd clash-compiler
+  $ git submodule update --init
   ``` 
 
 * Install `clash` in the `clash-compiler` directory:
