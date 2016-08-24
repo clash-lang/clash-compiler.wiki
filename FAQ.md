@@ -45,7 +45,7 @@ __NB: The following instructions assume you have already installed a released ve
 
 * Download and install [git](https://git-scm.com/downloads).
 * Download and install [stack](https://github.com/commercialhaskell/stack#readme).
-* Clone the clash repository:
+* Clone the `clash` repository:
 
   ```
   $ git clone https://github.com/clash-lang/clash-compiler.git
