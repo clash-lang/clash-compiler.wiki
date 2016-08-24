@@ -12,17 +12,14 @@ __NB: The following commands should _not_ be run in a directory containing a `st
 
 You can _globally_ install `clash` using `stack` by:
 ```
-$ stack setup --resolver=nightly
-$ stack install --resolver=nightly clash-ghc
+$ stack setup --resolver=lts-6.13
+$ stack install --resolver=lts-6.13 clash-ghc
 Run from outside a project, using implicit global project config
-Using resolver: nightly specified on command line
-Selected resolver: nightly-2015-11-23
 ...
 Copied executables to /Users/baaijcpr/.local/bin:
 - clash
 ```
-What you should remember are: 
-* The selected resolver, in the above case: `nightly-2015-11-23`
+What you should remember is: 
 * The location of the `clash` executable, which in the above case is: `/Users/baaijcpr/.local/bin`
 
 Now, given the situation where:
@@ -32,14 +29,14 @@ Now, given the situation where:
 To subsequently run in interactive mode do:
 ```
 $ cd foo/bar
-$ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash --interactive Baz.hs
+$ stack exec --resolver=lts-6.13 -- /Users/baaijcpr/.local/bin/clash --interactive Baz.hs
 clash> :vhdl
 ``` 
 
 To run in batch mode do:
 ```
 $ cd foo/bar
-$ stack exec --resolver=nightly-2015-11-23 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.hs
+$ stack exec --resolver=lts-6.13 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.hs
 ```
 
 ## How do I run the _development_ version of `clash`?
