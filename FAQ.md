@@ -13,7 +13,7 @@ __NB: The following commands should _not_ be run in a directory containing a `st
 You can _globally_ install `clash` using `stack` by:
 ```
 $ stack setup --resolver=nightly-2017-01-17
-$ stack install --resolver=nightly-2017-01-17 clash-ghc
+$ stack install --resolver=nightly-2017-01-17 clash-ghc-0.7.0.1
 Run from outside a project, using implicit global project config
 ...
 Copied executables to /Users/baaijcpr/.local/bin:
