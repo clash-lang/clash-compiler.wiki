@@ -12,8 +12,8 @@ __NB: The following commands should _not_ be run in a directory containing a `st
 
 You can _globally_ install `clash` using `stack` by:
 ```
-$ stack setup --resolver=nightly-2017-01-17
-$ stack install --resolver=nightly-2017-01-17 clash-ghc-0.7.0.1
+$ stack setup --resolver=lts-8.12
+$ stack install --resolver=lts-8.12 clash-ghc-0.7.1
 Run from outside a project, using implicit global project config
 ...
 Copied executables to /Users/baaijcpr/.local/bin:
@@ -29,14 +29,14 @@ Now, given the situation where:
 To subsequently run in interactive mode do:
 ```
 $ cd foo/bar
-$ stack exec --resolver=nightly-2017-01-17 -- /Users/baaijcpr/.local/bin/clash --interactive Baz.hs
+$ stack exec --resolver=lts-8.12 -- /Users/baaijcpr/.local/bin/clash --interactive Baz.hs
 clash> :vhdl
 ``` 
 
 To run in batch mode do:
 ```
 $ cd foo/bar
-$ stack exec --resolver=nightly-2017-01-17 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.hs
+$ stack exec --resolver=lts-8.12 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.hs
 ```
 
 ## How do I run the _development_ version of `clash`?
