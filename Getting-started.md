@@ -48,7 +48,7 @@ Try to run VHDL and (System)Verilog generation on some of the files in the `test
 
 # Running the testsuite
 
-1. Install [ghdl](http://sourceforge.net/projects/ghdl-updates/) for your platform.
+1. Install [ghdl 3.1](http://sourceforge.net/projects/ghdl-updates/) for your platform.
 2. Install [iverilog](http://iverilog.wikia.com/wiki/Installation_Guide). Make sure the package you install comes with a version of the `vvp` program that supports the `-N` option.
 
    Some installation suggestions:
