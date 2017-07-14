@@ -1,11 +1,11 @@
-#Git, Stack, and GitHub
+# Git, Stack, and GitHub
 
 All development takes place on Github, so familiarity with `git` is helpful.
 
 * Download and install [git](https://git-scm.com/downloads).
 * Download and install [stack](https://github.com/commercialhaskell/stack#readme).
 
-#Hacking
+# Hacking
 
 Download sources:
 ```
