@@ -64,7 +64,10 @@ Try to run VHDL and (System)Verilog generation on some of the files in the `test
      ```
      $ brew install icarus-verilog --HEAD
      ```
-3. Run the testsuite:
+3. Install __modelsim__; there is a free version available from Intel/Altera: https://www.altera.com/products/design-software/model---simulation/modelsim-altera-software.html
+   At the moment, there is no __modelsim__ for OS X, which means that if you use OS X you will have to disable the SystemVerilog tests in the testsuite as those tests need __modelsim__.
+
+4. Run the testsuite:
    
    ```
    $ stack exec -- clash-testsuite
