@@ -5,3 +5,6 @@
 - Add `isInoutType` to [`clash-lib:Clash.Netlist.Util](https://github.com/clash-lang/clash-compiler/blob/b78b260b3fe19f7d1f82c36e6619f500fb92f444/clash-lib/src/Clash/Netlist/Util.hs) that checks whether a type is an `Inout` type.
 - In [`genComponentT`](https://github.com/clash-lang/clash-compiler/blob/b78b260b3fe19f7d1f82c36e6619f500fb92f444/clash-lib/src/Clash/Netlist.hs#L160) ensure that `Component` get a proper `inout` annotation.
 - Extend the modules in `clash-lib:Clash.Backend` so that `inout` ports are created when the annotation in `Component` says so.
+
+# Test
+Build a primitive that uses `inout` ports, like an SDRAM controller, and test that proper HDL is generated.
