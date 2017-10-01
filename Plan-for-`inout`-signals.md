@@ -1,0 +1,3 @@
+# Plan
+- Add `data Inout (domain :: Domain) a` to [`clash-prelude:Clash.Signal.Internal`](https://github.com/clash-lang/clash-prelude/blob/master/src/Clash/Signal/Internal.hs), probably needs the `EmptyDataDecls` language extension
+- Extend [ghcTypeToHWType](https://github.com/clash-lang/clash-compiler/blob/b78b260b3fe19f7d1f82c36e6619f500fb92f444/clash-ghc/src-ghc/Clash/GHC/NetlistTypes.hs#L33) so that `Inout domain a` is translated just like `a`. 
