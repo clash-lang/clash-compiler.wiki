@@ -49,6 +49,10 @@ Try to run VHDL and (System)Verilog generation on some of the files in the `test
 # Running the testsuite
 
 1. Install [ghdl 3.1](http://sourceforge.net/projects/ghdl-updates/) for your platform.
+    * Ubuntu 16.04 users can download Debian packages [here](https://www.dropbox.com/sh/m7970aftogf9tco/AABqhGZvaSku11kDQqe1xLM4a?dl=0). Install with:
+      * `dpkg -i gnat-4.8-base_4.8.2-8ubuntu3_amd64.deb`
+      * `dpkg -i libgnat-4.8_4.8.2-8ubuntu3_amd64.deb`
+      * `dpkg -i ghdl_0.31-1pgavin2~trusty2_amd64.deb`
 2. Install [iverilog](http://iverilog.wikia.com/wiki/Installation_Guide). Make sure the package you install comes with a version of the `vvp` program that supports the `-N` option.
 
    Some installation suggestions:
