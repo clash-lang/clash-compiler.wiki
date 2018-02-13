@@ -44,7 +44,7 @@ $ stack exec --resolver=lts-8.12 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.
 __NB: The following instructions assume you have already installed a released version of `clash`__
 
 * Download and install [git](https://git-scm.com/downloads).
-* Download and install [stack](https://github.com/commercialhaskell/stack#readme).
+* Download and install [cabal-install-head](https://launchpad.net/~hvr/+archive/ubuntu/ghc).
 * Clone the `clash` repository:
 
   ```
@@ -56,7 +56,7 @@ __NB: The following instructions assume you have already installed a released ve
 * Install `clash` in the `clash-compiler` directory:
 
   ```
-  $ stack build
+  $ cabal new-build all
   ```
 
 Now, given the situation where:
@@ -66,7 +66,7 @@ Now, given the situation where:
 
 To run in interactive mode do:
 ```
-$ stack exec -- clash --interactive
+$ cabal new-run clashi
 clash> :cd ../foo/bar
 clash> :l Baz.hs
 clash> :vhdl
@@ -74,7 +74,7 @@ clash> :vhdl
 
 To run in batch mode do:
 ```
-$ stack exec -- clash --vhdl -i../foo/bar ../foo/bar/Baz.hs
+$ cabal new-run -- clash --vhdl -i../foo/bar ../foo/bar/Baz.hs
 ```
 
 ## How do I run `clash` within a `cabal` sandbox?
