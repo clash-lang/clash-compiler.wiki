@@ -1,4 +1,4 @@
-# Git, Stack, and GitHub
+# Git, Cabal, and GitHub
 
 All development takes place on Github, so familiarity with `git` is helpful.
 
