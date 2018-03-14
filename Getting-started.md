@@ -3,7 +3,7 @@
 All development takes place on Github, so familiarity with `git` is helpful.
 
 * Download and install [git](https://git-scm.com/downloads).
-* Download and install [stack](https://github.com/commercialhaskell/stack#readme).
+* Download and install [cabal-install-2.2 or cabal-install-head](https://launchpad.net/~hvr/+archive/ubuntu/ghc).
 
 # Hacking
 
@@ -24,7 +24,7 @@ git submodule update --init
 
 Run:
 ```
-$ stack build
+$ cabal new-build all
 ```
 
 Then to work interactively with the CLaSH compiler, run:
@@ -74,7 +74,7 @@ Try to run VHDL and (System)Verilog generation on some of the files in the `test
 4. Run the testsuite:
    
    ```
-   $ stack exec -- clash-testsuite
+   $ cabal new-run -- clash-testsuite -j20
    ```
 
 # Supplying patches
@@ -147,8 +147,8 @@ Patches are only accepted through GitHub pull requests.
 11. Make sure the testsuite passes:
 
    ```
-   $ stack build
-   $ stack exec -- clash-testsuite
+   $ cabal new-build all
+   $ stack new-run -- clash-testsuite -j20
    ```
 12. Create a pull request:
    
@@ -166,8 +166,8 @@ Patches are only accepted through GitHub pull requests.
    ```
    $ git pull --rebase origin master
    ... fix any conflicts ...
-   $ stack build
-   $ stack exec -- clash-testsuite
+   $ cabal new-build all
+   $ cabal new-run -- clash-testsuite -j20
    ... ensure the testsuite passes ...
    $ git push --force
    ```
