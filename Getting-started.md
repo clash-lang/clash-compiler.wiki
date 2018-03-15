@@ -148,7 +148,7 @@ Patches are only accepted through GitHub pull requests.
 
    ```
    $ cabal new-build all
-   $ stack new-run -- clash-testsuite -j20
+   $ cabal new-run -- clash-testsuite -j20
    ```
 12. Create a pull request:
    
