@@ -140,29 +140,29 @@ Date:   Wed Aug 15 16:49:59 2018 +0200
 commit: 4b57d48bdbc0f34789437d2ecdc9555437a72626
 ```
 examples/FIR.hs
-time                 68.83 ms   (67.80 ms .. 69.76 ms)
+time                 68.83 ms   (67.80 ms .. 69.76 ms) (12x speedup over baseline)
                      0.999 R²   (0.997 R² .. 1.000 R²)
-mean                 68.38 ms   (67.73 ms .. 69.12 ms)
+mean                 68.38 ms   (67.73 ms .. 69.12 ms) (12x speedup over baseline)
 std dev              1.294 ms   (900.2 μs .. 1.742 ms)
 
 examples/Queens.hs
-time                 12.95 ms   (12.62 ms .. 13.24 ms)
+time                 12.95 ms   (12.62 ms .. 13.24 ms) (11.5x speedup over baseline)
                      0.995 R²   (0.992 R² .. 0.998 R²)
-mean                 12.77 ms   (12.61 ms .. 13.03 ms)
+mean                 12.77 ms   (12.61 ms .. 13.03 ms) (12x speedup over baseline)
 std dev              527.8 μs   (430.0 μs .. 727.1 μs)
 variance introduced by outliers: 17% (moderately inflated)
 
 benchmark/tests/BundleMapRepeat.hs
-time                 122.1 ms   (119.9 ms .. 123.4 ms)
+time                 122.1 ms   (119.9 ms .. 123.4 ms) (40x speedup over baseline)
                      1.000 R²   (0.998 R² .. 1.000 R²)
-mean                 120.1 ms   (118.3 ms .. 121.5 ms)
+mean                 120.1 ms   (118.3 ms .. 121.5 ms) (41x speedup over baseline)
 std dev              2.412 ms   (1.736 ms .. 3.080 ms)
 variance introduced by outliers: 11% (moderately inflated)
 
 benchmark/tests/PipelinesViaFolds.hs
-time                 128.5 ms   (125.7 ms .. 131.3 ms)
+time                 128.5 ms   (125.7 ms .. 131.3 ms) (52x speedup over baseline)
                      0.999 R²   (0.998 R² .. 1.000 R²)
-mean                 128.9 ms   (127.8 ms .. 130.2 ms)
+mean                 128.5 ms   (127.8 ms .. 130.2 ms) (53.5x speedup over baseline)
 std dev              1.887 ms   (1.356 ms .. 2.642 ms)
 variance introduced by outliers: 11% (moderately inflated)
 ``` 
