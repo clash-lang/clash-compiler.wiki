@@ -76,6 +76,9 @@ To run in batch mode do:
 ```
 $ cabal new-run -- clash --vhdl -i../foo/bar ../foo/bar/Baz.hs
 ```
+While debugging the compiler it can often be useful to dump 
+various intermediate representations. This can be done using the `-fclash-debug $level$`
+flag, where `$level` is one of `DebugAll`, `DebugNone`, `DebugFinal`, `DebugName`, or `DebugApplied`.
 
 ## How do I run `clash` within a `cabal` sandbox?
 
