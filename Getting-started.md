@@ -7,6 +7,12 @@ All development takes place on Github, so familiarity with `git` is helpful.
 
 # Hacking
 
+Install prerequisites:
+
+```
+$ sudo apt install build-essential g++-multilib iverilog
+```
+
 Download sources:
 ```
 $ git clone https://github.com/clash-lang/clash-compiler.git
