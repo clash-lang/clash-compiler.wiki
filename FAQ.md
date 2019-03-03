@@ -44,7 +44,6 @@ $ stack exec --resolver=lts-8.12 -- /Users/baaijcpr/.local/bin/clash --vhdl Baz.
 __NB: The following instructions assume you have already installed a released version of `clash`__
 
 * Download and install [git](https://git-scm.com/downloads).
-* Download and install [cabal-install-head](https://launchpad.net/~hvr/+archive/ubuntu/ghc).
 * Clone the `clash` repository:
 
   ```
@@ -56,7 +55,7 @@ __NB: The following instructions assume you have already installed a released ve
 * Install `clash` in the `clash-compiler` directory:
 
   ```
-  $ cabal new-build all
+  $ cabal new-build clash-ghc
   ```
 
 Now, given the situation where:
