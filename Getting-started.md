@@ -83,7 +83,13 @@ Try to run VHDL and (System)Verilog generation on some of the files in the `test
 4. Run the testsuite:
    
    ```
-   $ cabal new-run -- clash-testsuite -j20
+   $ cabal new-run -- clash-testsuite
+   ```
+   
+   Note that if you didn't install ModelSim, you need to run with the SystemVerilog tests disabled:
+
+   ```
+   $ cabal new-run --fdisable-sv-tests -- clash-testsuite
    ```
 
 # Supplying patches
@@ -157,7 +163,7 @@ Patches are only accepted through GitHub pull requests.
 
    ```
    $ cabal new-build all
-   $ cabal new-run -- clash-testsuite -j20
+   $ cabal new-run -- clash-testsuite
    ```
 12. Create a pull request:
    
@@ -176,7 +182,7 @@ Patches are only accepted through GitHub pull requests.
    $ git pull --rebase origin master
    ... fix any conflicts ...
    $ cabal new-build all
-   $ cabal new-run -- clash-testsuite -j20
+   $ cabal new-run -- clash-testsuite
    ... ensure the testsuite passes ...
    $ git push --force
    ```
