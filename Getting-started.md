@@ -163,11 +163,11 @@ Patches are only accepted through GitHub pull requests.
 12. Create a pull request:
    
    * Go to `https://github.com/<GITHUB_USERNAME>/clash-compiler`
-   * Select the \<BRANCH_NAME\> <img src=https://help.github.com/assets/images/help/branch/pick-your-branch.png height=150 />
+   * Select the \<BRANCH_NAME\> <img src=https://help.github.com/assets/images/help/pull_requests/branch-dropdown.png height=250 />
    * Click the __Compare & review__ button <img src=https://help.github.com/assets/images/help/pull_requests/pull-request-start-review-button.png height=100 />
    * Click the __Create pull request__ button.
 
-     <img src=https://help.github.com/assets/images/help/pull_requests/pull-request-review-page.png width=600 />
+     <img src=https://help.github.com/assets/images/help/pull_requests/pullrequest-send.png width=200 />
 13. Updating the pull request:
 
    * Once you've created a pull request, any changes to your branch will automatically be added to the pull request.
