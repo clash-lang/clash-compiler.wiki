@@ -17,7 +17,7 @@ std dev              854.1 ns   (565.6 ns .. 1.394 μs)
 variance introduced by outliers: 32% (moderately inflated)
 ```
 
-Not tracking unknown values (i.e. RAMs and registers always power up in a defined state) we see:
+Not tracking unknown values (i.e. RAMs and registers always power up in a defined state, and using `seq` instead of `seqX`) we see:
 
 ```
 benchmarking RAMs/blockRam# (100% writes)
