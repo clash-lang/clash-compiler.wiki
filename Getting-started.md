@@ -2,7 +2,7 @@
 
 All development takes place on Github, so familiarity with `git` is helpful.
 
-* Download and install [git](https://git-scm.com/downloads).
+* Download and install [git](https://linkify.me/1CBSglm).
 * Download and install [cabal-install-2.4 or cabal-install-head](https://launchpad.net/~hvr/+archive/ubuntu/ghc).
 
 # Hacking
